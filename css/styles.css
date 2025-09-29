@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 120px;
+  padding: 0 40px;
+  line-height: 100px;
+  font-family: "Poppins", sans-serif;
+}
+
+header h1 {
+  font-size: 40px;
+}
+
+.search-container #search-input {
+  width: 300px;
+  height: 45px;
+  padding: 15px 10px;
+  border: 1px solid #c8c8c8;
+  border-radius: 5px;
+}
+
+.search-container #search-input:focus {
+}
+
+.search-container #search-input::placeholder {
+}
+
+.search-container #search-btn {
+  width: 50px;
+  height: 45px;
+  background: transparent;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.search-icon {
+}
+
+.fa-ranking-star {
+  padding-right: 8px;
+}
+
+/* TV 카드 컨테이너 */
+#card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 55px;
+}
+
+#card-container .card-box {
+  max-width: 400px;
+  margin: 50px 0;
+  padding: 20px;
+  border: 1px solid #c8c8c8;
+  border-radius: 5px;
+  cursor: pointer;
+  box-shadow: 0 0 0 1px;
+}
+
+#card-container .card-box:hover {
+  transform: translateY(-10px);
+  transition: 0.3s;
+}
+
+#card-container .card-box img {
+  width: 100%;
+  margin-bottom: 20px;
+  border-radius: 5px;
+}
+
+#card-container .card-box .card-title {
+  margin: 10px 0;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+  font-family: "Poppins", sans-serif;
+}
+
+#card-container .card-box .card-info {
+  font-size: 14px;
+  line-height: 18px;
+  word-break: break-all;
+  text-align: justify;
+  margin-bottom: 10px;
+}
+
+#card-container .card-box .card-score {
+  text-align: end;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* 모달 */
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+}
+
+#close-button {
+  display: block;
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+#bookmark-button {
+  display: block;
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* 북마크 컨테이너 */
+.bookmark-container {
+  display: flex;
+  justify-content: flex-end;
+  margin: 20px 20px;
+}
+
+.bookmark-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.modal-button-wrapper {
+  display: flex;
+}
